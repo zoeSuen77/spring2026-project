@@ -1,0 +1,5 @@
+Win + R → 输入 cmd → 回车
+cd C:\Users\34634\Desktop\project1
+make
+.\bin\producer.exe
+.\bin\consumer.exe
