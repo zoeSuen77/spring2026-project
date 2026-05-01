@@ -1,0 +1,32 @@
+# Test Cases for Project 2
+
+## Test Case 1
+**Input File:** project2-test1-input.txt
+**Content:** BCCABBDDAECCBBAEDDCCBCCABBDDAECCBBAEDDCC
+**Expected Output:**
+- Bytes read: 40
+- Character frequencies: E:4, D:8, A:6, C:12, B:10
+- Compression ratio: ~225%
+- Decompressed file matches original
+
+## Test Case 2
+**Input File:** project2-test2-input.txt
+**Content:** SISSY SEES THE SEA-SHE SELLS SEA-SHELLS
+**Expected Output:**
+- Bytes read: 39
+- Character frequencies vary by spaces and letters
+- Compression ratio: ~287%
+- Decompressed file matches original
+
+## Test Case 3
+**Input File:** project2-test3-input.txt
+**Content:** NIYON MH MONANOYIN.    NIYON HMATAMHMONAN.  OYIN
+**Expected Output:**
+- Bytes read: 48
+- Character frequencies for letters and spaces
+- Compression ratio: ~315%
+- Decompressed file matches original
+
+## Verification
+Use `diff original.txt decompressed.dec` to verify correctness.
+All test cases should show no differences.
