@@ -1,0 +1,13 @@
+=== Dijkstra's Algorithm ===
+0 = 0.0; path = <  >
+1 = 4.0; path = < 0, 1 >
+2 = 2.0; path = < 0, 2 >
+3 = 9.0; path = < 0, 1, 3 >
+4 = 11.0; path = < 0, 1, 3, 4 >
+
+=== Bellman-Ford Algorithm ===
+0 = 0.0; path = <  >
+1 = 4.0; path = < 0, 1 >
+2 = 2.0; path = < 0, 2 >
+3 = 9.0; path = < 0, 1, 3 >
+4 = 11.0; path = < 0, 1, 3, 4 >
