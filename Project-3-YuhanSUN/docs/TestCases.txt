@@ -1,0 +1,15 @@
+Sample Test Case for Project 3
+
+Input file: input/project3-data.txt
+
+Expected output order for formula cells:
+  A3
+  C4
+  A1
+  A2
+
+Expected evaluated values:
+  A3 = 7
+  C4 = 9
+  A1 = 2
+  A2 = 0

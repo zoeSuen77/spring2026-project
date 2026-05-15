@@ -1,0 +1,6 @@
+# Sample spreadsheet input for Project 3
+# Based on the example in spring2026-project3.pdf
+A1 = C4-7
+A2 = A3+A1-C4
+A3 = 7
+C4 = 9
